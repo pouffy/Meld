@@ -1,0 +1,9 @@
+{
+  "block.meld.spirit_focus": "Spirit Focus",
+  "item.meld.boreal_spirit": "Boreal Spirit",
+  "itemGroup.meld_fusion_of_souls": "Meld: Fusion of Souls",
+  "itemGroup.meld_imbued_artifice": "Meld: Imbued Artifice",
+  "meld.gui.spirit.boreal": "Boreal",
+  "meld.gui.spirit.boreal.counted": "%1$s Boreal",
+  "meld.gui.spirit.boreal.flavour": "Frozen"
+}

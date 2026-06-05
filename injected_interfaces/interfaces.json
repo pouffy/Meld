@@ -1,0 +1,5 @@
+{
+    "com/sammy/malum/common/block/storage/jar/SpiritJarBlockEntity": [
+        "io/github/pouffy/meld/common/magic/ISpiritSource"
+    ]
+}

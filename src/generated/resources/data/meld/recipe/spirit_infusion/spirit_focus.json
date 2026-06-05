@@ -1,0 +1,39 @@
+{
+  "type": "malum:spirit_infusion",
+  "extraInputs": [
+    {
+      "count": 2,
+      "item": "minecraft:redstone"
+    },
+    {
+      "count": 4,
+      "item": "malum:large_strange_crystal"
+    },
+    {
+      "count": 6,
+      "tag": "c:ingots/copper"
+    }
+  ],
+  "input": {
+    "count": 4,
+    "item": "malum:convoluted_lens"
+  },
+  "result": {
+    "count": 4,
+    "id": "meld:spirit_focus"
+  },
+  "spirits": [
+    {
+      "type": "malum:aerial",
+      "count": 32
+    },
+    {
+      "type": "malum:arcane",
+      "count": 16
+    },
+    {
+      "type": "malum:infernal",
+      "count": 8
+    }
+  ]
+}

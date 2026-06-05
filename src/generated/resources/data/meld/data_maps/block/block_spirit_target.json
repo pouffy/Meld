@@ -1,0 +1,8 @@
+{
+  "values": {
+    "malum:spirit_jar": "meld:spirit_jar",
+    "minecraft:carrots": "meld:bonemealable",
+    "minecraft:potatoes": "meld:bonemealable",
+    "minecraft:wheat": "meld:bonemealable"
+  }
+}

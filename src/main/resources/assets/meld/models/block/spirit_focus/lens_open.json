@@ -1,0 +1,6 @@
+{
+  "parent": "meld:block/spirit_focus/lens",
+  "textures": {
+    "lens": "meld:block/spirit_manipulation/spirit_focus_lens_open"
+  }
+}

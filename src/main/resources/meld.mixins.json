@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "io.github.pouffy.meld.mixin",
+  "target": "@env(DEFAULT)",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "meld.refmap.json",
+  "mixins": [
+    "accessor.SpiritJarBlockEntityAccessor"
+  ],
+  "client": [
+    "client.DebugRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

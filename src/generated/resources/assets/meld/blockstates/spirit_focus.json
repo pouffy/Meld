@@ -1,0 +1,108 @@
+{
+  "variants": {
+    "facing=down,open=false,waterlogged=false": {
+      "model": "meld:block/spirit_focus",
+      "x": 180
+    },
+    "facing=down,open=false,waterlogged=true": {
+      "model": "meld:block/spirit_focus",
+      "x": 180
+    },
+    "facing=down,open=true,waterlogged=false": {
+      "model": "meld:block/spirit_focus_open",
+      "x": 180
+    },
+    "facing=down,open=true,waterlogged=true": {
+      "model": "meld:block/spirit_focus_open",
+      "x": 180
+    },
+    "facing=east,open=false,waterlogged=false": {
+      "model": "meld:block/spirit_focus",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,open=false,waterlogged=true": {
+      "model": "meld:block/spirit_focus",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,open=true,waterlogged=false": {
+      "model": "meld:block/spirit_focus_open",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,open=true,waterlogged=true": {
+      "model": "meld:block/spirit_focus_open",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north,open=false,waterlogged=false": {
+      "model": "meld:block/spirit_focus",
+      "x": 90
+    },
+    "facing=north,open=false,waterlogged=true": {
+      "model": "meld:block/spirit_focus",
+      "x": 90
+    },
+    "facing=north,open=true,waterlogged=false": {
+      "model": "meld:block/spirit_focus_open",
+      "x": 90
+    },
+    "facing=north,open=true,waterlogged=true": {
+      "model": "meld:block/spirit_focus_open",
+      "x": 90
+    },
+    "facing=south,open=false,waterlogged=false": {
+      "model": "meld:block/spirit_focus",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,open=false,waterlogged=true": {
+      "model": "meld:block/spirit_focus",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,open=true,waterlogged=false": {
+      "model": "meld:block/spirit_focus_open",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,open=true,waterlogged=true": {
+      "model": "meld:block/spirit_focus_open",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up,open=false,waterlogged=false": {
+      "model": "meld:block/spirit_focus"
+    },
+    "facing=up,open=false,waterlogged=true": {
+      "model": "meld:block/spirit_focus"
+    },
+    "facing=up,open=true,waterlogged=false": {
+      "model": "meld:block/spirit_focus_open"
+    },
+    "facing=up,open=true,waterlogged=true": {
+      "model": "meld:block/spirit_focus_open"
+    },
+    "facing=west,open=false,waterlogged=false": {
+      "model": "meld:block/spirit_focus",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,open=false,waterlogged=true": {
+      "model": "meld:block/spirit_focus",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,open=true,waterlogged=false": {
+      "model": "meld:block/spirit_focus_open",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,open=true,waterlogged=true": {
+      "model": "meld:block/spirit_focus_open",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

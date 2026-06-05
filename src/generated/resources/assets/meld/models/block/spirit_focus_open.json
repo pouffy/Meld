@@ -1,0 +1,6 @@
+{
+  "parent": "meld:block/spirit_focus/base",
+  "textures": {
+    "base": "meld:block/spirit_manipulation/spirit_focus_open"
+  }
+}

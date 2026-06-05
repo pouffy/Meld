@@ -1,0 +1,57 @@
+{
+  "format_version": "1.21.6",
+  "parent": "block/block",
+  "textures": {
+    "particle": "#base"
+  },
+  "elements": [
+    {
+      "from": [4, 0, 4],
+      "to": [12, 2, 12],
+      "rotation": {"angle": 0, "axis": "y", "origin": [2, 0, 2]},
+      "faces": {
+        "north": {"uv": [0, 8, 8, 10], "texture": "#base"},
+        "east": {"uv": [0, 8, 8, 10], "texture": "#base"},
+        "south": {"uv": [0, 8, 8, 10], "texture": "#base"},
+        "west": {"uv": [0, 8, 8, 10], "texture": "#base"},
+        "up": {"uv": [0, 0, 8, 8], "texture": "#base"},
+        "down": {"uv": [0, 0, 8, 8], "texture": "#base"}
+      }
+    },
+    {
+      "from": [5, 0, 2],
+      "to": [11, 1, 14],
+      "rotation": {"angle": 0, "axis": "y", "origin": [5, 0, 2]},
+      "faces": {
+        "north": {"uv": [0, 10, 1, 16], "rotation": 90, "texture": "#base"},
+        "east": {"uv": [0, 15, 12, 16], "texture": "#base"},
+        "south": {"uv": [0, 10, 1, 16], "rotation": 90, "texture": "#base"},
+        "west": {"uv": [0, 15, 12, 16], "texture": "#base"},
+        "up": {"uv": [0, 10, 12, 16], "rotation": 90, "texture": "#base"},
+        "down": {"uv": [0, 10, 12, 16], "rotation": 90, "texture": "#base"}
+      }
+    },
+    {
+      "from": [2, 0, 5],
+      "to": [14, 1, 11],
+      "rotation": {"angle": 0, "axis": "y", "origin": [5, 0, 2]},
+      "faces": {
+        "north": {"uv": [0, 15, 12, 16], "texture": "#base"},
+        "east": {"uv": [0, 10, 1, 16], "rotation": 90, "texture": "#base"},
+        "south": {"uv": [0, 15, 12, 16], "texture": "#base"},
+        "west": {"uv": [0, 10, 1, 16], "rotation": 90, "texture": "#base"},
+        "up": {"uv": [0, 10, 12, 16], "texture": "#base"},
+        "down": {"uv": [0, 10, 12, 16], "texture": "#base"}
+      }
+    }
+  ],
+  "display": {},
+  "groups": [
+    {
+      "name": "base",
+      "origin": [8, 8, 8],
+      "color": 0,
+      "children": [0, 1, 2]
+    }
+  ]
+}
